@@ -139,4 +139,8 @@ SELECT name, (run_scored + wicket_taken*25) AS impact_created FROM ipl_player
 SELECT DISTINCT role from ipl_player
 
 
--- DOL 
+-- DOL  (Data Query Language) is used to retrieve or fetch data from
+--  database tables without modifying the data.
+--  Main DQL command:
+
+-- - SELECT – Retrieves data from a table.
