@@ -10,5 +10,10 @@
 --     has_joined BOOLEAN DEFAUlT false
 -- );
 
-ALTer TABLE student 
+ALTER TABLE student 
 ADD COLUMN inrollement_date DATE DEFAULT CURRENT_DATE
+
+
+-- DDL DDL (Data Definition Language) is a category of SQL
+--  commands used to create, modify, and delete the structure
+--   of database objects, such as tables and databases.
