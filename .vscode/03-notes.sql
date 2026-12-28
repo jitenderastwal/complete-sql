@@ -8,7 +8,8 @@
 CREATE TABLE canteen (
     canteen_id INT PRIMARY KEY,
     menu VARCHAR (),
-    
+    time INT ,
+
 )
 
 
