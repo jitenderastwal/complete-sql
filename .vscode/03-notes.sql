@@ -5,7 +5,11 @@
 -- ----------------------------------------------------
 -- SETUP: Create a fresh table
 -- ----------------------------------------------------
-
+CREATE TABLE canteen (
+    canteen_id INT PRIMARY KEY,
+    menu VARCHAR (),
+    
+)
 
 
 
@@ -66,3 +70,5 @@ DELETE FROM canteen_menu WHERE price > 50;
 
 -- Check final state
 SELECT * FROM canteen_menu;
+
+
