@@ -5,12 +5,13 @@
 -- ----------------------------------------------------
 -- SETUP: Create a fresh table
 -- ----------------------------------------------------
-CREATE TABLE canteen (
-    canteen_id INT PRIMARY KEY,
-    menu VARCHAR (),
-    time INT ,
-
-)
+CREATE TABLE candidate (
+    candidate_id SERIAL PRIMARY KEY,
+    name VARCHAR(100),
+    email  VARCHAR(100) NOT NULL,
+    college  VARCHAR(200),
+    field VARCHAR(200) default 'SDE'
+);
 
 
 
@@ -19,12 +20,24 @@ CREATE TABLE canteen (
 -- ====================================================
 
 -- A. Insert Single Row
+INSERT INTO candidate 
+(name,email,college)
+VALUES
+('jeetu','jitende@gmail.com','DCRUST');
 
 
 -- B. Insert Multiple Rows
+INSERT INTO candidate 
+(name,email,college)
+VALUES
+('jd','jb@gamil.com','lpu'),
+('kc','disdb@gamil.com','klc'),
+('gc','jdib@gamil.com','mnc');
 
 
 -- Check dataSELECT * FROM canteen_menu;
+
+SELECT * FROM candidate;
 
 -- ====================================================
 -- 2. UPDATE (The 'U' in CRUD)
@@ -32,23 +45,27 @@ CREATE TABLE canteen (
 -- CRITICAL: Always use WHERE!
 
 -- A. Inflation hits! Increase Vada Pav price to 20.
-UPDATE canteen_menu 
-SET price = 20 
-WHERE item_name = 'Vada Pav';
+UPDATE candidate
+SET name='pawan'
+WHERE name= 'jd';
 
 -- B. Bulk Update (Happy Hour!)
 -- Reduce price of all Beverages by 5 rupees.
-UPDATE canteen_menu
-SET price = price - 5
-WHERE category = 'Beverages';
+
+-- UPDATE table 
+-- SET price=price-5;
+
+
+UPDATE cabdidate 
+SET name='same name'
 
 -- C. Mark item as unavailable (Samosas are finished)
-UPDATE canteen_menu
-SET is_available = FALSE
-WHERE item_name = 'Samosa';
+UPDATE candidate 
+SET field='cse'
+WHERE name='kc';
 
 -- Check changes
-SELECT * FROM canteen_menu;
+SELECT * FROM candidate;
 
 -- ====================================================
 -- 3. DELETE (The 'D' in CRUD)
@@ -57,8 +74,8 @@ SELECT * FROM canteen_menu;
 
 -- A. Delete specific item
 -- Nobody buys Cold Coffee here, remove it.
-DELETE FROM canteen_menu 
-WHERE item_name = 'Cold Coffee';
+DELETE FROM candidate 
+WHERE name='pawan';
 
 -- B. Delete conditionally
 -- Remove any item that costs more than 100 (Too expensive for students)
@@ -70,6 +87,8 @@ DELETE FROM canteen_menu WHERE price > 50;
 -- DELETE FROM canteen_menu;
 
 -- Check final state
-SELECT * FROM canteen_menu;
+SELECT * FROM candidate;
 
 
+-- DML It is a category of SQL commands used to insert, update, delete 
+-- and retrieve data from database tables
