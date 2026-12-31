@@ -20,13 +20,13 @@ INSERT INTO smart_watch_sales (brand, model, city, units_sold, price_per_unit, s
 ('Boat', 'Xtend', 'Pune', 25, 1200.00, '2023-10-04'),
 ('Noise', 'Pro 4', 'Delhi', 12, 2500.00, '2023-10-05');
 
-
+DELETE  FROM smart_watch_sales
 -- ====================================================
 -- 1. BASIC AGGREGATIONS
 -- ====================================================
 
 -- A. COUNT: How many sales records do we have?
-
+SELECT COUNT(*) as toatalrecord FROM smart_watch_sales;
 -- B. SUM: What is the total revenue? (Units * Price)
 
 -- C. AVG: What is the average price of a watch sold?
